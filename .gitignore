@@ -1,0 +1,12 @@
+# Databricks / Python local artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+# Secrets and local config
+*.pem
+*.key
+secrets.json
+credentials.json
